@@ -1,4 +1,4 @@
-# Skydimo SK0L27 plugin for SignalRGB zxc
+# Skydimo SK0L27 plugin for SignalRGB zxc1
 
 SignalRGB device plugin for the four-zone, 27-inch Skydimo SK0L27 monitor light strip.
 
